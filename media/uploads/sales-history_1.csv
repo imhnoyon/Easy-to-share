@@ -1,0 +1,11 @@
+Order ID,Course,Customer,Price,Commission %,Commission Amount,Status,Date
+ORD-8821,Advanced React Development,Sarah Johnson,€299.00,15%,€44.85,Paid,Feb 10, 2026
+ORD-8820,TypeScript Mastery,Michael Chen,€199.00,15%,€29.85,Approved,Feb 9, 2026
+ORD-8819,Node.js Complete Guide,Emma Wilson,€249.00,15%,€37.35,Pending,Feb 8, 2026
+ORD-8818,Full Stack Web Development,James Brown,€399.00,15%,€59.85,Paid,Feb 7, 2026
+ORD-8817,Python for Data Science,Olivia Martinez,€279.00,15%,€41.85,Approved,Feb 6, 2026
+ORD-8816,UI/UX Design Fundamentals,Liam Thompson,€179.00,15%,€26.85,Paid,Feb 5, 2026
+ORD-8815,GraphQL for Beginners,Sophia Davis,€149.00,15%,€22.35,Pending,Feb 4, 2026
+ORD-8814,Docker & Kubernetes,Noah Garcia,€329.00,15%,€49.35,Approved,Feb 3, 2026
+ORD-8813,Machine Learning A-Z,Isabella Lee,€449.00,15%,€67.35,Paid,Feb 2, 2026
+ORD-8812,AWS Cloud Practitioner,Ethan White,€219.00,15%,€32.85,Paid,Feb 1, 2026
